@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+body::-webkit-scrollbar {
+    background-color: rgb(218, 214, 214);
+    width: 8px;
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: rgb(233, 232, 232);
+    width: 8px;
+    height: 8px;
+}
+
+body::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:active {
+    background-color: #0066f6;
+}
+
+.auth-form{
+    @apply space-y-4 mt-20;
+}
+
+.auth-form input{
+    @apply w-full px-3 py-2 border border-zinc-300 focus:outline-none;
+}
+
+.auth-form button{
+    @apply w-full bg-[#0066f6] text-white py-2 font-medium hover:transform hover:scale-105 transition;
+}
